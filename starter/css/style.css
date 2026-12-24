@@ -1,0 +1,102 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Josefin Sans', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #22262b;
+  background-color: #f6f6f2;
+}
+
+.site-header {
+  padding: 1rem;
+  background-color: #22262b;
+}
+
+.site-name {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.main-nav ul {
+  display: flex;
+  list-style: none;
+  padding-left: 0;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.main-nav a {
+  font-weight: 700;
+  text-decoration: none;
+  color: #f0e6c8;
+}
+
+main {
+  padding: 1rem;
+}
+
+h1 {
+  font-size: 1.75rem;
+  line-height: 1.3;
+  color: #22262b;
+}
+
+h2 {
+  font-size: 1.25rem;
+  color: #22262b;
+}
+
+.quick-links {
+  display: flex;
+  list-style: none;
+  gap: 0.5rem;
+  padding-left: 0;
+  flex-wrap: wrap;
+  margin: 1rem 0;
+}
+
+.quick-links a {
+  padding: 0.5rem 1rem;
+  border: 1px solid #22262b;
+  border-radius: 6px;
+  font-weight: 700;
+  text-decoration: none;
+  color: #22262b;
+  background-color: #ffffff;
+}
+
+.level-list li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links {
+  display: flex;
+  list-style: none;
+  gap: 1rem;
+  padding-left: 0;
+  flex-wrap: wrap;
+  margin: 0 0 0.5rem;
+}
+
+.footer-links a {
+  text-decoration: none;
+  color: #f0e6c8;
+}
+
+.site-footer {
+  padding: 1rem;
+  font-size: 0.9375rem;
+  color: #f6f6f2;
+  background-color: #22262b;
+}
+
+.site-footer p {
+  margin: 0;
+}
